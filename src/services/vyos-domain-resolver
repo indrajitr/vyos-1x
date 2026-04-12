@@ -68,6 +68,7 @@ ipv4_tables = {
 ipv6_tables = {
     'ip6 vyos_mangle',
     'ip6 vyos_filter',
+    'ip vyos_nat',
     'ip6 raw'
 }
 

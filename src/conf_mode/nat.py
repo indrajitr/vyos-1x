@@ -160,7 +160,7 @@ def verify(nat):
                         group_name = group_name[1:]
                     group_obj = dict_search_args(nat['firewall_group'], 'interface_group', group_name)
                     if group_obj is None:
-                        raise ConfigError(f'Invalid interface group "{group_name}" on source nat rule')
+                        raise ConfigError(f'Invalid interface group "{group_name}" on source NAT rule')
                     if not group_obj:
                         Warning(f'interface-group "{group_name}" has no members!')
 
@@ -191,7 +191,7 @@ def verify(nat):
                         group_name = group_name[1:]
                     group_obj = dict_search_args(nat['firewall_group'], 'interface_group', group_name)
                     if group_obj is None:
-                        raise ConfigError(f'Invalid interface group "{group_name}" on destination nat rule')
+                        raise ConfigError(f'Invalid interface group "{group_name}" on destination NAT rule')
                     if not group_obj:
                         Warning(f'interface-group "{group_name}" has no members!')
 
